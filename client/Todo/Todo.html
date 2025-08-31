@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="Todo.js" defer></script>
+    <title>To do lista</title>
+  </head>
+  <body>
+    <main>
+      <section>
+        <button id="logout">Logga ut</button>
+      </section>
+      <hr />
+      <h1>Produkter</h1>
+      <section id="itemlist"></section>
+      <hr />
+      <h2>Lägg till en uppgift</h2>
+      <section>
+        <form id="itemform">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Vad behöver du göra?"
+            required
+            minlength="1"
+          />
+          <button id="addItem">Lägg till</button>
+        </form>
+      </section>
+      <hr />
+      <section id="adminSection" style="display: none; margin-top: 20px">
+        <h2>Registrera ny användare</h2>
+        <form id="registerForm">
+          <input id="firstName" placeholder="Förnamn" required minlength="2" />
+          <input id="lastName" placeholder="Efternamn" required minlength="2" />
+          <input
+            id="userName"
+            placeholder="Användarnamn"
+            required
+            minlength="2"
+          />
+          <input id="email" type="email" placeholder="E-post" required />
+          <input
+            id="password"
+            type="password"
+            placeholder="Lösenord"
+            required
+            minlength="7"
+            maxlength="20"
+            pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{7,20}$"
+            title="Måste vara 7–20 tecken och innehålla minst en liten bokstav, en stor bokstav, en siffra och ett specialtecken."
+          />
+          <button type="submit">Registrera</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
